@@ -1,0 +1,40 @@
+#include <iostream>
+#include <vector>
+#include <list>
+using namespace std;
+//class to construct the list using Adjacency list
+class adjListGraph{
+    public:
+        int V;
+        list<int>* l;
+        //the constructor for the initialization of the attributes
+        adjListGraph(int size){
+            V = size;
+            l = new list<int>[size];
+        }
+        //the method to connect the nodes together
+        void addEdge(int u , int v){
+            l[u].push_back(v);
+            l[v].push_back(u);
+        }
+        //the method to print the list
+        void display(){
+            for(int i = 0 ; i < V ; i++){
+                cout<<i<<"-> ";
+                for(int val : l[i]){
+                    cout<<val<<"  ";
+                }
+                cout<<endl;
+            }
+        }
+};
+int main() {
+    adjListGraph G1(5);
+    G1.addEdge(1,3);
+    G1.addEdge(2,3);
+    G1.addEdge(2,4);
+    G1.addEdge(4,0);
+
+    G1.display();
+    return 0;
+}
