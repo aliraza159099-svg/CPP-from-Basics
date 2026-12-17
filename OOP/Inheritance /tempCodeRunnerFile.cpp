@@ -1,3 +1,0 @@
-Human(){
-    //     gender = "Male/female";
-    // }
