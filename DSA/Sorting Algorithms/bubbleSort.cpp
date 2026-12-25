@@ -4,7 +4,6 @@
 #include <thread>
 using namespace std;
 #include <cstdlib>
-#include <compare>
 
 //function to copy the original array
 // Function to copy the original array
@@ -15,9 +14,6 @@ int* copyArray(int arr[], int size) {
     }
     return newArray;
 }
-
-
-
 
 //the bubble algorithm
 void bubbleSort(int arr[], int n) {
@@ -45,11 +41,9 @@ void bubbleSort(int arr[], int n) {
 
 void long_operation()
 {
-    /* Simulating a long, heavy operation. */
-
-    using namespace std::chrono_literals;
-    std::this_thread::sleep_for(150ms);
+    std::this_thread::sleep_for(std::chrono::milliseconds(150));
 }
+
 
 int main()
 {
