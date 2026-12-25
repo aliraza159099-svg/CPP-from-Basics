@@ -124,12 +124,8 @@ void quickSort(int arr[], int low, int high) {
 
 void long_operation()
 {
-    /* Simulating a long, heavy operation. */
-
-    using namespace std::chrono_literals;
-    std::this_thread::sleep_for(150ms);
+    std::this_thread::sleep_for(std::chrono::milliseconds(150));
 }
-
 int main()
 {
     using std::chrono::high_resolution_clock;
